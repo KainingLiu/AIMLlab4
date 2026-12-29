@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.obj
+*.exe
+.env
+# Private report drafts may contain student IDs.
+/report/

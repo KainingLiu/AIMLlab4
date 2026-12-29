@@ -1,0 +1,4 @@
+# Keep frozen artifacts and experiment records byte-identical across platforms.
+* -text
+*.pdf binary
+*.zip binary
