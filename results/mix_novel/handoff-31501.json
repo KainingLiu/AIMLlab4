@@ -1,0 +1,85 @@
+{
+ "source": "9a2411a7340bc257c0d14a4e4736232008f803687d4ced5bc480558001d8858e",
+ "official": false,
+ "load_time": 0.17284220000146888,
+ "conditions": [
+  {
+   "map": "handoff-31501",
+   "family": "handoff",
+   "known": false,
+   "role": -1,
+   "partner": "self",
+   "seeds": [
+    12581,
+    12582,
+    12583,
+    12584
+   ],
+   "orders": [
+    12,
+    12,
+    11,
+    12
+   ],
+   "mean": 11.75,
+   "sd": 0.5,
+   "zero": 0.0,
+   "wall": 0.6602492000019993,
+   "infer": 0.6455674998796894,
+   "max_call": 0.33493400000588736,
+   "p95_call": 1.500500475231092e-05
+  },
+  {
+   "map": "handoff-31501",
+   "family": "handoff",
+   "known": false,
+   "role": 0,
+   "partner": "balanced",
+   "seeds": [
+    12581,
+    12582,
+    12583,
+    12584
+   ],
+   "orders": [
+    9,
+    10,
+    9,
+    9
+   ],
+   "mean": 9.25,
+   "sd": 0.5,
+   "zero": 0.0,
+   "wall": 0.5434112000002642,
+   "infer": 0.523044699933962,
+   "max_call": 0.2784869999959483,
+   "p95_call": 0.007503784997970789
+  },
+  {
+   "map": "handoff-31501",
+   "family": "handoff",
+   "known": false,
+   "role": 1,
+   "partner": "balanced",
+   "seeds": [
+    12581,
+    12582,
+    12583,
+    12584
+   ],
+   "orders": [
+    10,
+    9,
+    9,
+    9
+   ],
+   "mean": 9.25,
+   "sd": 0.5,
+   "zero": 0.0,
+   "wall": 0.7273254000028828,
+   "infer": 0.7028008000270347,
+   "max_call": 0.42210500000510365,
+   "p95_call": 0.008844939995833549
+  }
+ ]
+}

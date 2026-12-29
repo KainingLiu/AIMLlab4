@@ -1,0 +1,79 @@
+Using Python 3.13.5 environment at: D:\LEARN\tmp\lab4-env
+Resolved 54 packages in 21.12s
+Downloading scipy (34.9MiB)
+Downloading jaxlib (55.2MiB)
+Downloading pandas (10.2MiB)
+Downloading tensorstore (13.8MiB)
+Downloading pillow (6.9MiB)
+Downloading matplotlib (8.9MiB)
+Downloading jax (2.6MiB)
+Downloading fonttools (2.8MiB)
+Downloading numpy (12.0MiB)
+ Downloaded jax
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded matplotlib
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded tensorstore
+ Downloaded scipy
+ Downloaded jaxlib
+Prepared 47 packages in 3m 33s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 54 packages in 6.53s
+ + absl-py==2.5.1
+ + chex==0.1.90
+ + cloudpickle==3.1.3
+ + colorama==0.4.6
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + etils==1.12.2
+ + farama-notifications==0.0.6
+ + flax==0.10.6
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + gymnasium==1.3.0
+ + gymnax==1.1.0
+ + humanize==4.17.0
+ + importlib-resources==7.1.0
+ + iniconfig==2.3.1
+ + jax==0.6.2
+ + jaxlib==0.6.2
+ + jaxtyping==0.3.11
+ + kiwisolver==1.5.1
+ + markdown-it-py==4.3.0
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + ml-dtypes==0.7.0
+ + msgpack==1.2.4
+ + nest-asyncio==1.6.0
+ + numpy==2.5.5
+ + opt-einsum==3.4.0
+ + optax==0.2.5
+ + orbax-checkpoint==0.11.13
+ + packaging==26.4
+ + pandas==3.1.1
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.4
+ + rich==15.0.0
+ + safetensors==0.8.0
+ + scipy==1.18.1
+ + seaborn==0.13.2
+ + setuptools==84.2.1
+ + simplejson==4.3.0
+ + tensorstore==0.1.87
+ + toolz==1.2.0
+ + treescope==0.1.11
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + wadler-lindig==0.1.8
+ + zipp==4.1.2

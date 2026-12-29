@@ -1,0 +1,85 @@
+{
+ "source": "08abdd6c62bd6cfa9d2dcb48cb56b1ea0ff2d113c2cbbeb4987383a33592c5e2",
+ "official": false,
+ "load_time": 0.1606824999980745,
+ "conditions": [
+  {
+   "map": "bottleneck-31011",
+   "family": "bottleneck",
+   "known": false,
+   "role": -1,
+   "partner": "self",
+   "seeds": [
+    12381,
+    12382,
+    12383,
+    12384
+   ],
+   "orders": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "mean": 13.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.38468689999717753,
+   "infer": 0.3668661001356668,
+   "max_call": 0.18071719999716152,
+   "p95_call": 1.200000406242907e-05
+  },
+  {
+   "map": "bottleneck-31011",
+   "family": "bottleneck",
+   "known": false,
+   "role": 0,
+   "partner": "balanced",
+   "seeds": [
+    12381,
+    12382,
+    12383,
+    12384
+   ],
+   "orders": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "mean": 11.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.7409729999999399,
+   "infer": 0.7157344000370358,
+   "max_call": 0.18711469999834662,
+   "p95_call": 0.0039366999986668715
+  },
+  {
+   "map": "bottleneck-31011",
+   "family": "bottleneck",
+   "known": false,
+   "role": 1,
+   "partner": "balanced",
+   "seeds": [
+    12381,
+    12382,
+    12383,
+    12384
+   ],
+   "orders": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "mean": 11.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.7449550000019372,
+   "infer": 0.7184733000103734,
+   "max_call": 0.17121169999882113,
+   "p95_call": 0.004149204998611746
+  }
+ ]
+}

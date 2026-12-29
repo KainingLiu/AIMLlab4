@@ -1,0 +1,140 @@
+{
+  "records": [
+    {
+      "map": "cramped_room",
+      "steps": 1600,
+      "orders": 17,
+      "interact": 431,
+      "both_interact": 26,
+      "loose_change": 56,
+      "collisions": 431
+    },
+    {
+      "map": "coord_ring",
+      "steps": 1600,
+      "orders": 9,
+      "interact": 255,
+      "both_interact": 21,
+      "loose_change": 21,
+      "collisions": 540
+    },
+    {
+      "map": "forced_coord",
+      "steps": 1600,
+      "orders": 37,
+      "interact": 798,
+      "both_interact": 141,
+      "loose_change": 324,
+      "collisions": 0
+    },
+    {
+      "map": "asymm_advantages",
+      "steps": 1600,
+      "orders": 41,
+      "interact": 921,
+      "both_interact": 205,
+      "loose_change": 48,
+      "collisions": 0
+    },
+    {
+      "map": "counter_circuit",
+      "steps": 1600,
+      "orders": 6,
+      "interact": 244,
+      "both_interact": 24,
+      "loose_change": 41,
+      "collisions": 460
+    },
+    {
+      "map": "known-open",
+      "steps": 1600,
+      "orders": 4,
+      "interact": 233,
+      "both_interact": 21,
+      "loose_change": 8,
+      "collisions": 645
+    },
+    {
+      "map": "known-ring",
+      "steps": 1600,
+      "orders": 5,
+      "interact": 222,
+      "both_interact": 24,
+      "loose_change": 8,
+      "collisions": 615
+    },
+    {
+      "map": "known-bottleneck",
+      "steps": 1600,
+      "orders": 17,
+      "interact": 348,
+      "both_interact": 28,
+      "loose_change": 15,
+      "collisions": 393
+    },
+    {
+      "map": "known-handoff",
+      "steps": 1600,
+      "orders": 19,
+      "interact": 524,
+      "both_interact": 31,
+      "loose_change": 197,
+      "collisions": 0
+    },
+    {
+      "map": "known-multiroom",
+      "steps": 1600,
+      "orders": 7,
+      "interact": 273,
+      "both_interact": 24,
+      "loose_change": 18,
+      "collisions": 407
+    },
+    {
+      "map": "open-1000",
+      "steps": 1600,
+      "orders": 4,
+      "interact": 233,
+      "both_interact": 21,
+      "loose_change": 8,
+      "collisions": 645
+    },
+    {
+      "map": "ring-1100",
+      "steps": 1600,
+      "orders": 1,
+      "interact": 171,
+      "both_interact": 16,
+      "loose_change": 11,
+      "collisions": 738
+    },
+    {
+      "map": "bottleneck-1200",
+      "steps": 1600,
+      "orders": 10,
+      "interact": 273,
+      "both_interact": 24,
+      "loose_change": 4,
+      "collisions": 482
+    },
+    {
+      "map": "handoff-1300",
+      "steps": 1600,
+      "orders": 21,
+      "interact": 538,
+      "both_interact": 58,
+      "loose_change": 198,
+      "collisions": 0
+    },
+    {
+      "map": "multiroom-1400",
+      "steps": 1600,
+      "orders": 3,
+      "interact": 234,
+      "both_interact": 17,
+      "loose_change": 15,
+      "collisions": 568
+    }
+  ],
+  "wall": 22.679457500002172
+}

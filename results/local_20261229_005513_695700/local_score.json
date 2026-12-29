@@ -1,0 +1,37 @@
+{
+  "submission_sha256": "9a2411a7340bc257c0d14a4e4736232008f803687d4ced5bc480558001d8858e",
+  "all_public": {
+    "known_self": 14.166666666666666,
+    "known_cross": 11.848958333333334,
+    "transfer": 10.970312499999999,
+    "local_weighted": 12.260119047619046,
+    "conditions": 140,
+    "episodes": 2240
+  },
+  "public_120": {
+    "balanced+delivery": {
+      "known_self": 14.166666666666666,
+      "known_cross": 11.848958333333334,
+      "transfer": 10.9375,
+      "local_weighted": 12.250744047619047,
+      "conditions": 120,
+      "episodes": 1920
+    },
+    "balanced+patient": {
+      "known_self": 14.166666666666666,
+      "known_cross": 11.848958333333334,
+      "transfer": 10.99140625,
+      "local_weighted": 12.266145833333335,
+      "conditions": 120,
+      "episodes": 1920
+    },
+    "delivery+patient": {
+      "known_self": 14.166666666666666,
+      "known_cross": 11.848958333333334,
+      "transfer": 10.982031249999999,
+      "local_weighted": 12.263467261904761,
+      "conditions": 120,
+      "episodes": 1920
+    }
+  }
+}

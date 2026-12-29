@@ -1,0 +1,21 @@
+        cramped_room 1 0 mean  11.96 start  12.00 last  12.00 calls   1542 time   14.2
+        cramped_room 0 0 mean  11.95 start  12.00 last  11.85 calls   1567 time   14.9
+          coord_ring 1 0 mean  14.18 start  14.30 last  14.25 calls   1939 time   17.6
+          coord_ring 0 0 mean  14.18 start  14.25 last  14.25 calls   2007 time   18.7
+    asymm_advantages 0 0 mean  21.01 start  21.10 last  21.00 calls   4435 time   40.2
+        forced_coord 1 0 mean  14.82 start  14.80 last  14.85 calls   5381 time   49.4
+        forced_coord 0 0 mean  14.84 start  14.85 last  14.80 calls   5324 time   53.5
+    asymm_advantages 1 0 mean  21.01 start  21.05 last  21.05 calls   4508 time   40.9
+     counter_circuit 0 0 mean  12.82 start  12.85 last  12.85 calls   5746 time   71.3
+     counter_circuit 1 0 mean  12.80 start  12.85 last  12.90 calls   5777 time   76.5
+          known-ring 0 0 mean  12.29 start  12.40 last  12.30 calls   6617 time   62.1
+          known-ring 1 0 mean  12.25 start  12.20 last  12.20 calls   6327 time   59.2
+          known-open 1 0 mean  10.32 start  10.30 last  10.45 calls  13678 time  141.2
+          known-open 0 0 mean  10.30 start  10.35 last  10.15 calls  14143 time  170.0
+    known-bottleneck 0 0 mean  11.11 start  11.25 last  11.20 calls  12373 time  153.1
+    known-bottleneck 1 0 mean  11.05 start  11.10 last  11.00 calls  12142 time  142.6
+     known-multiroom 0 0 mean   9.84 start   9.75 last   9.80 calls  12343 time  141.5
+       known-handoff 0 0 mean   8.14 start   8.10 last   8.20 calls  18297 time  180.6
+       known-handoff 1 0 mean   8.13 start   8.05 last   8.15 calls  18457 time  188.4
+     known-multiroom 1 0 mean   9.87 start   9.90 last   9.85 calls  12364 time  144.6
+mean 12.643555555555555

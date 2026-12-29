@@ -1,0 +1,85 @@
+{
+ "source": "08abdd6c62bd6cfa9d2dcb48cb56b1ea0ff2d113c2cbbeb4987383a33592c5e2",
+ "official": false,
+ "load_time": 0.148896099999547,
+ "conditions": [
+  {
+   "map": "ring-30510",
+   "family": "ring",
+   "known": false,
+   "role": -1,
+   "partner": "self",
+   "seeds": [
+    11081,
+    11082,
+    11083,
+    11084
+   ],
+   "orders": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "mean": 9.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.3768402999994578,
+   "infer": 0.3620546999736689,
+   "max_call": 0.18205680000392022,
+   "p95_call": 1.2500000593718141e-05
+  },
+  {
+   "map": "ring-30510",
+   "family": "ring",
+   "known": false,
+   "role": 0,
+   "partner": "balanced",
+   "seeds": [
+    11081,
+    11082,
+    11083,
+    11084
+   ],
+   "orders": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "mean": 8.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.6007213999982923,
+   "infer": 0.5766652001038892,
+   "max_call": 0.15726359999825945,
+   "p95_call": 0.0038439000018115547
+  },
+  {
+   "map": "ring-30510",
+   "family": "ring",
+   "known": false,
+   "role": 1,
+   "partner": "balanced",
+   "seeds": [
+    11081,
+    11082,
+    11083,
+    11084
+   ],
+   "orders": [
+    8,
+    8,
+    8,
+    7
+   ],
+   "mean": 7.75,
+   "sd": 0.5,
+   "zero": 0.0,
+   "wall": 0.7124025000011898,
+   "infer": 0.6815526999489521,
+   "max_call": 0.1618266000004951,
+   "p95_call": 0.005356130000654957
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "independent rerun, compare all fields except elapsed time",
+  "matched": {
+    "AB_11.json": true,
+    "AB_22.json": true,
+    "AB_33.json": true,
+    "A_11.json": true,
+    "A_22.json": true,
+    "A_33.json": true,
+    "base_11.json": true,
+    "base_22.json": true,
+    "base_33.json": true,
+    "B_11.json": true,
+    "B_22.json": true,
+    "B_33.json": true
+  }
+}

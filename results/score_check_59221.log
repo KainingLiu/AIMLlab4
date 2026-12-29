@@ -1,0 +1,157 @@
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+         coord_ring     self -1  18.00 max 0.009 infer   0.06
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+   asymm_advantages     self -1  26.00 max 0.007 infer   0.07
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+       cramped_room     self -1  13.00 max 0.004 infer   0.05
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+       forced_coord     self -1  18.00 max 0.018 infer   0.08
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+    counter_circuit     self -1  16.00 max 0.014 infer   0.08
+       cramped_room balanced  0  12.00 max 0.064 infer   0.24
+       forced_coord balanced  0  14.81 max 0.023 infer   0.28
+         coord_ring balanced  0  14.31 max 0.074 infer   0.50
+   asymm_advantages balanced  0  20.62 max 0.023 infer   0.67
+    counter_circuit balanced  0  12.56 max 0.075 infer   0.80
+       cramped_room balanced  1  12.00 max 0.079 infer   0.23
+       forced_coord balanced  1  14.31 max 0.042 infer   0.60
+         coord_ring balanced  1  14.44 max 0.078 infer   0.43
+   asymm_advantages balanced  1  20.62 max 0.066 infer   0.80
+       cramped_room  patient  0  12.00 max 0.085 infer   0.21
+       forced_coord  patient  0  15.31 max 0.022 infer   0.20
+         coord_ring  patient  0  14.88 max 0.104 infer   0.29
+    counter_circuit balanced  1  12.50 max 0.082 infer   1.30
+       cramped_room  patient  1  12.00 max 0.104 infer   0.22
+   asymm_advantages  patient  0  20.62 max 0.063 infer   1.05
+       forced_coord  patient  1  15.19 max 0.021 infer   0.20
+         coord_ring  patient  1  14.81 max 0.151 infer   0.35
+    counter_circuit  patient  0  12.88 max 0.102 infer   0.61
+       cramped_room delivery  0  12.00 max 0.080 infer   0.21
+       forced_coord delivery  0  14.88 max 0.021 infer   0.32
+         coord_ring delivery  0  14.56 max 0.079 infer   0.29
+   asymm_advantages  patient  1  20.56 max 0.111 infer   0.71
+       cramped_room delivery  1  12.00 max 0.068 infer   0.17
+    counter_circuit  patient  1  12.94 max 0.046 infer   0.44
+       forced_coord delivery  1  14.81 max 0.031 infer   0.45
+         coord_ring delivery  1  14.62 max 0.112 infer   0.30
+   asymm_advantages delivery  0  20.88 max 0.022 infer   0.27
+   asymm_advantages delivery  1  20.88 max 0.074 infer   0.49
+         known-open     self -1  12.00 max 0.026 infer   0.12
+         known-ring     self -1  15.00 max 0.014 infer   0.10
+   known-bottleneck     self -1  13.00 max 0.028 infer   0.13
+    counter_circuit delivery  0  10.62 max 0.075 infer   4.34
+         known-open balanced  0  10.44 max 0.046 infer   0.70
+      known-handoff     self -1  10.00 max 0.032 infer   0.14
+         known-ring balanced  0  12.06 max 0.041 infer   0.77
+   known-bottleneck balanced  0  11.31 max 0.060 infer   1.15
+         known-open balanced  1  10.38 max 0.022 infer   0.65
+      known-handoff balanced  0   8.00 max 0.032 infer   0.41
+         known-ring balanced  1  12.25 max 0.040 infer   0.77
+   known-bottleneck balanced  1  11.38 max 0.052 infer   0.99
+    counter_circuit delivery  1  10.56 max 0.081 infer   4.02
+      known-handoff balanced  1   7.75 max 0.026 infer   0.27
+         known-ring  patient  0  12.44 max 0.039 infer   0.47
+         known-open  patient  0  10.50 max 0.051 infer   0.50
+   known-bottleneck  patient  0  11.38 max 0.033 infer   0.55
+         known-ring  patient  1  12.19 max 0.019 infer   0.28
+      known-handoff  patient  0   7.69 max 0.032 infer   0.22
+         known-open  patient  1  10.75 max 0.024 infer   0.56
+    known-multiroom     self -1  11.00 max 0.028 infer   0.12
+         known-ring delivery  0  12.12 max 0.046 infer   0.52
+      known-handoff  patient  1   7.94 max 0.024 infer   0.18
+   known-bottleneck  patient  1  11.75 max 0.023 infer   0.39
+         known-ring delivery  1  12.31 max 0.027 infer   0.28
+      known-handoff delivery  0   7.94 max 0.027 infer   0.23
+   known-bottleneck delivery  0  11.25 max 0.031 infer   0.71
+    known-multiroom balanced  0   9.38 max 0.090 infer   1.45
+         known-open delivery  0   9.94 max 0.048 infer   2.33
+      known-handoff delivery  1   8.19 max 0.024 infer   0.20
+   known-bottleneck delivery  1  11.50 max 0.021 infer   0.46
+          open-1020     self -1  17.50 max 0.240 infer   0.53
+    known-multiroom balanced  1   9.31 max 0.085 infer   1.67
+          open-1040     self -1  15.62 max 0.237 infer   0.52
+         known-open delivery  1   9.81 max 0.080 infer   2.74
+          ring-1120     self -1  13.00 max 0.297 infer   0.60
+    known-multiroom  patient  0   9.75 max 0.138 infer   0.85
+    known-multiroom  patient  1   9.81 max 0.096 infer   0.74
+          ring-1140     self -1  12.00 max 0.341 infer   0.73
+          open-1020 balanced  0  14.88 max 0.213 infer   7.64
+    known-multiroom delivery  0   8.50 max 0.083 infer   2.62
+          ring-1120 balanced  0  10.75 max 0.218 infer   5.79
+          open-1040 balanced  0  13.88 max 0.267 infer   7.76
+          ring-1140 balanced  0  10.31 max 0.291 infer   5.36
+    known-multiroom delivery  1   8.56 max 0.099 infer   2.32
+          ring-1120 balanced  1  10.50 max 0.226 infer   4.97
+          open-1020 balanced  1  15.00 max 0.280 infer   7.07
+    bottleneck-1220     self -1   8.31 max 0.378 infer   0.79
+          ring-1140 balanced  1  10.69 max 0.261 infer   4.88
+          open-1040 balanced  1  13.31 max 0.237 infer   6.90
+          ring-1120  patient  0  10.88 max 0.257 infer   4.30
+          open-1020  patient  0  15.00 max 0.261 infer   6.17
+          ring-1140  patient  0  10.81 max 0.271 infer   4.51
+    bottleneck-1220 balanced  0   7.56 max 0.356 infer   6.53
+          open-1040  patient  0  13.44 max 0.253 infer   6.54
+          ring-1120  patient  1  10.81 max 0.208 infer   4.75
+          ring-1140  patient  1  10.81 max 0.346 infer   4.99
+          open-1020  patient  1  15.00 max 0.244 infer   6.51
+    bottleneck-1220 balanced  1   7.31 max 0.416 infer   6.41
+          ring-1120 delivery  0  10.94 max 0.280 infer   4.71
+          open-1040  patient  1  13.75 max 0.334 infer   6.15
+          ring-1140 delivery  0   9.62 max 0.252 infer   5.61
+          open-1020 delivery  0  14.94 max 0.339 infer   6.13
+          ring-1120 delivery  1  11.12 max 0.193 infer   4.36
+    bottleneck-1220  patient  0   7.81 max 0.333 infer   5.10
+          open-1040 delivery  0  13.44 max 0.255 infer   6.49
+    bottleneck-1240     self -1  10.00 max 0.343 infer   0.73
+          ring-1140 delivery  1   9.81 max 0.241 infer   5.70
+    bottleneck-1220  patient  1   7.94 max 0.378 infer   5.25
+          open-1020 delivery  1  15.00 max 0.303 infer   6.34
+       handoff-1320     self -1  14.00 max 0.474 infer   0.97
+          open-1040 delivery  1  13.44 max 0.247 infer   6.26
+    bottleneck-1240 balanced  0   8.75 max 0.327 infer   5.54
+       handoff-1340     self -1  13.00 max 0.420 infer   0.87
+       handoff-1320 balanced  0  10.31 max 0.487 infer   3.12
+     multiroom-1420     self -1   5.00 max 0.309 infer   0.66
+    bottleneck-1220 delivery  0   7.56 max 0.337 infer   5.66
+       handoff-1340 balanced  0   9.44 max 0.458 infer   2.29
+       handoff-1320 balanced  1  10.38 max 0.448 infer   2.96
+    bottleneck-1240 balanced  1   8.75 max 0.390 infer   5.45
+       handoff-1340 balanced  1   9.31 max 0.488 infer   2.45
+       handoff-1320  patient  0  10.50 max 0.432 infer   2.57
+     multiroom-1420 balanced  0   3.75 max 0.261 infer   5.54
+    bottleneck-1220 delivery  1   7.69 max 0.323 infer   5.43
+       handoff-1340  patient  0   9.31 max 0.315 infer   2.07
+    bottleneck-1240  patient  0   8.81 max 0.380 infer   4.72
+       handoff-1320  patient  1  10.50 max 0.486 infer   2.67
+     multiroom-1440     self -1  12.00 max 0.207 infer   0.44
+       handoff-1340  patient  1   9.44 max 0.433 infer   2.22
+     multiroom-1420 balanced  1   3.88 max 0.284 infer   5.37
+       handoff-1320 delivery  0  10.38 max 0.358 infer   3.04
+       handoff-1340 delivery  0   9.31 max 0.376 infer   2.54
+    bottleneck-1240  patient  1   8.94 max 0.299 infer   5.13
+     multiroom-1440 balanced  0   9.19 max 0.193 infer   5.92
+       handoff-1340 delivery  1   9.31 max 0.523 infer   2.76
+       handoff-1320 delivery  1  10.44 max 0.540 infer   3.33
+     multiroom-1420  patient  0   3.94 max 0.343 infer   5.58
+    bottleneck-1240 delivery  0   8.69 max 0.389 infer   5.43
+     multiroom-1440 balanced  1   9.06 max 0.261 infer   5.42
+     multiroom-1420  patient  1   3.88 max 0.223 infer   4.29
+    bottleneck-1240 delivery  1   8.81 max 0.265 infer   4.25
+     multiroom-1440  patient  0   9.62 max 0.161 infer   4.11
+     multiroom-1420 delivery  0   3.88 max 0.226 infer   4.59
+     multiroom-1440  patient  1   9.38 max 0.169 infer   4.04
+     multiroom-1420 delivery  1   3.94 max 0.269 infer   4.20
+     multiroom-1440 delivery  0   8.88 max 0.193 infer   4.60
+     multiroom-1440 delivery  1   9.06 max 0.141 infer   4.89
+{'known_self': 14.166666666666666, 'known_cross': 11.848958333333334, 'new_self': 12.04375, 'new_cross': 9.896875, 'transfer': 10.970312499999999, 'local_weighted': 12.260119047619046, 'max_call': 0.5396720999997342, 'max_infer': 7.764645100010966, 'conditions': 140, 'episodes': 2240, 'wall': 150.63489860000118}
+Local public benchmark only. Hidden OJ partners, seeds and layouts are unavailable.
+all public styles        140 conditions   self 14.167   cross 11.849   transfer 10.970   B 12.2601
+balanced+delivery        120 conditions   self 14.167   cross 11.849   transfer 10.938   B 12.2507
+balanced+patient         120 conditions   self 14.167   cross 11.849   transfer 10.991   B 12.2661
+delivery+patient         120 conditions   self 14.167   cross 11.849   transfer 10.982   B 12.2635
+D:\LEARN\机器学习基础\实验\LAB4\results\local_20261229_005513_695700

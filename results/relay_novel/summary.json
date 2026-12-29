@@ -1,0 +1,13 @@
+{
+  "known_self": null,
+  "known_cross": null,
+  "new_self": 12.587499999999999,
+  "new_cross": 10.104166666666668,
+  "transfer": 11.345833333333333,
+  "local_weighted": null,
+  "max_call": 0.49964899999758927,
+  "max_infer": 2.27884220003034,
+  "conditions": 180,
+  "episodes": 720,
+  "wall": 23.149844600004144
+}

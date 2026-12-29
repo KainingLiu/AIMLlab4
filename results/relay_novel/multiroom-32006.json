@@ -1,0 +1,85 @@
+{
+ "source": "4b60f449e0084c5f660d2b070b5562614dae37923d5875b768784fe3f922d666",
+ "official": false,
+ "load_time": 0.1948768000002019,
+ "conditions": [
+  {
+   "map": "multiroom-32006",
+   "family": "multiroom",
+   "known": false,
+   "role": -1,
+   "partner": "self",
+   "seeds": [
+    14281,
+    14282,
+    14283,
+    14284
+   ],
+   "orders": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "mean": 10.0,
+   "sd": 0.0,
+   "zero": 0.0,
+   "wall": 0.7722100000028149,
+   "infer": 0.7483201999566518,
+   "max_call": 0.3873407999999472,
+   "p95_call": 1.960000372491777e-05
+  },
+  {
+   "map": "multiroom-32006",
+   "family": "multiroom",
+   "known": false,
+   "role": 0,
+   "partner": "balanced",
+   "seeds": [
+    14281,
+    14282,
+    14283,
+    14284
+   ],
+   "orders": [
+    6,
+    6,
+    7,
+    7
+   ],
+   "mean": 6.5,
+   "sd": 0.5773502691896257,
+   "zero": 0.0,
+   "wall": 2.3133964000007836,
+   "infer": 2.27884220003034,
+   "max_call": 0.4143108999996912,
+   "p95_call": 0.015719020003234607
+  },
+  {
+   "map": "multiroom-32006",
+   "family": "multiroom",
+   "known": false,
+   "role": 1,
+   "partner": "balanced",
+   "seeds": [
+    14281,
+    14282,
+    14283,
+    14284
+   ],
+   "orders": [
+    6,
+    6,
+    7,
+    7
+   ],
+   "mean": 6.5,
+   "sd": 0.5773502691896257,
+   "zero": 0.0,
+   "wall": 1.7618494999987888,
+   "infer": 1.7341844000620767,
+   "max_call": 0.30204439999943133,
+   "p95_call": 0.012970570001925806
+  }
+ ]
+}

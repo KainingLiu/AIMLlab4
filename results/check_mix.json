@@ -1,0 +1,13 @@
+{
+  "zip_sha256": "7cae052757a37bc68a47f6f772413337e92fb8a615da495f1c238385c65ceffe",
+  "py_sha256": "9a2411a7340bc257c0d14a4e4736232008f803687d4ced5bc480558001d8858e",
+  "imports": [
+    "collections",
+    "heapq"
+  ],
+  "load_seconds": 0.09500819999811938,
+  "equal_actions": 4800,
+  "max_call_seconds": 0.2497455999982776,
+  "rss_mib": 66.9609375,
+  "pass": true
+}
