@@ -1,0 +1,184 @@
+{
+  "training_seed": 22,
+  "weights": [
+    0.1928679336293527,
+    0.03250719615676093,
+    0.0550197536107136,
+    0.11403025625285108,
+    0.07033471663435857,
+    0.02921749281913754,
+    0.035995197071416574,
+    0.007418021310730874,
+    0.003039042954472798,
+    0.00364967212778903,
+    0.00330924886715202,
+    0.0012494073761389077,
+    0.010986841089155153,
+    0.05045169202151512,
+    0.010282839003248365,
+    0.08806864865774407
+  ],
+  "source": "mixed",
+  "min_count": 1,
+  "public": {
+    "cramped_room": {
+      "search_indices": [
+        4,
+        2,
+        5
+      ],
+      "actions": [
+        2062,
+        1890
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "coord_ring": {
+      "search_indices": [
+        16,
+        20,
+        14,
+        4
+      ],
+      "actions": [
+        8510,
+        7252
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "forced_coord": {
+      "search_indices": [
+        10,
+        23,
+        11,
+        13
+      ],
+      "actions": [
+        14989,
+        14333
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "asymm_advantages": {
+      "search_indices": [
+        14
+      ],
+      "actions": [
+        12690,
+        13075
+      ],
+      "sources": [
+        "wide",
+        "wide"
+      ]
+    },
+    "counter_circuit": {
+      "search_indices": [
+        9,
+        13,
+        16
+      ],
+      "actions": [
+        19153,
+        19411
+      ],
+      "sources": [
+        "wide",
+        "wide"
+      ]
+    },
+    "known-open": {
+      "search_indices": [
+        28,
+        11,
+        23,
+        29
+      ],
+      "actions": [
+        38189,
+        37234
+      ],
+      "sources": [
+        "wide",
+        "wide"
+      ]
+    },
+    "known-ring": {
+      "search_indices": [
+        13,
+        14,
+        19,
+        16
+      ],
+      "actions": [
+        11645,
+        10014
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "known-bottleneck": {
+      "search_indices": [
+        22,
+        8,
+        25,
+        11
+      ],
+      "actions": [
+        28622,
+        27071
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "known-handoff": {
+      "search_indices": [
+        17,
+        29,
+        23,
+        26
+      ],
+      "actions": [
+        51758,
+        43469
+      ],
+      "sources": [
+        "strong",
+        "strong"
+      ]
+    },
+    "known-multiroom": {
+      "search_indices": [
+        21,
+        28,
+        10,
+        13
+      ],
+      "actions": [
+        39253,
+        39024
+      ],
+      "sources": [
+        "wide",
+        "wide"
+      ]
+    }
+  },
+  "sha256": "9a2411a7340bc257c0d14a4e4736232008f803687d4ced5bc480558001d8858e",
+  "bytes": 7743594,
+  "zip_bytes": 2787318,
+  "zip_sha256": "7cae052757a37bc68a47f6f772413337e92fb8a615da495f1c238385c65ceffe"
+}
